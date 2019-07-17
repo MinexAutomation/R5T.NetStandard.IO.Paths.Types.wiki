@@ -1,6 +1,6 @@
-One of the simplest, most fundamental path operations is combining a directory path with a file name to get a file path.
+The fundamental path operation is combining two path segments into a single path segment using a directory separator. Creating a file-path from a directory-path and file-name is an example.
 
-This operation is just a string concatenation, but with one caveat: what directory separator should go between the end of the directory path and the beginning of the file name?
+This operation is, at base, just a string concatenation, but with one caveat: what directory separator should go between the end of the directory path and the beginning of the file name?
 
 There are only two choices: the Windows directory separator '\' and the non-Windows directory separator '/'.
 
